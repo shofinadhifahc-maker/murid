@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Orang Tua - TKAT AT-TAUFIQIYAH</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loginMurid" class="login-page">
+    <div class="login-card">
+        <img src="gambar.jpg" class="login-logo" alt="Logo Sekolah">
+        <h1>TKAT AT-TAUFIQIYAH</h1>
+        <p>Portal Orang Tua</p>
+
+        <form id="formLoginMurid">
+            <label>Username</label>
+            <input id="usernameMurid" required placeholder="Username dari guru">
+
+            <label>Password</label>
+            <input id="passwordMurid" type="password" required placeholder="Password">
+
+            <button class="btn-primary full">Login</button>
+        </form>
+
+    </div>
+</div>
+
+<div id="websiteMurid" class="app-page hidden">
+    <aside class="sidebar">
+        <div class="brand">
+            <img src="gambar.jpg" alt="Logo">
+            <div>
+                <h3>TKAT</h3>
+                <small>AT-TAUFIQIYAH</small>
+            </div>
+        </div>
+
+        <nav class="menu">
+            <button class="active" onclick="bukaHalamanMurid('dashboardMurid')">🏠 Dashboard</button>
+            <button onclick="bukaHalamanMurid('dataAnak')">👧 Data Anak</button>
+            <button onclick="bukaHalamanMurid('absensiAnak')">📝 Absensi</button>
+            <button onclick="bukaHalamanMurid('pembayaranAnak')">💰 Pembayaran</button>
+        </nav>
+
+        <button class="logout-btn" onclick="logoutMurid()">Keluar</button>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div>
+                <h2 id="judulMurid">Dashboard</h2>
+                <p>Portal Informasi Murid dan Orang Tua</p>
+            </div>
+            <div class="user-info" id="namaLoginMurid">👤 Orang Tua</div>
+        </header>
+
+        <section id="dashboardMurid" class="halaman">
+            <div class="welcome">
+                <div>
+                    <h2>Selamat Datang! 🌿</h2>
+                    <p>Pantau informasi pendidikan dan perkembangan kehadiran anak.</p>
+                </div>
+                <img src="gambar.png" alt="Logo">
+            </div>
+
+            <div class="panel" id="ringkasanAnak"></div>
+        </section>
+
+        <section id="dataAnak" class="halaman hidden">
+            <div class="panel">
+                <h3>Data Anak</h3>
+                <div id="detailAnak"></div>
+            </div>
+        </section>
+
+        <section id="absensiAnak" class="halaman hidden">
+            <div class="panel">
+                <h3>Riwayat Absensi Anak</h3>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tanggal</th>
+                                <th>Status Kehadiran</th>
+                            </tr>
+                        </thead>
+                        <tbody id="riwayatAbsensi"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="pembayaranAnak" class="halaman hidden">
+            <div class="panel">
+                <h3>Riwayat Pembayaran</h3>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Keterangan</th>
+                                <th>Jumlah</th>
+                                <th>Tanggal</th>
+                            </tr>
+                        </thead>
+                        <tbody id="riwayatPembayaran"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <footer>© 2026 TKAT AT-TAUFIQIYAH</footer>
+    </main>
+</div>
+
+<script src="murid.js"></script>
+</body>
+</html>
